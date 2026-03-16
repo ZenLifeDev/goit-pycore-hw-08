@@ -1,0 +1,2 @@
+# Залежності проєкту
+# Оновити командою: pip freeze > requirements.txt
